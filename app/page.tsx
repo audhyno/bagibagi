@@ -160,7 +160,7 @@ export default function Home() {
         </div>
       </header>
 
-      <main className="mx-auto max-w-[1200px] px-3 pb-16 pt-4 sm:px-6">
+      <main className="mx-auto max-w-[1200px] px-3 pb-10 pt-4 sm:px-6">
         <div className="mb-4 flex flex-wrap items-end gap-2">
           <label className="min-w-0 flex-1">
             <span className="label">Nama patungan</span>
@@ -422,6 +422,13 @@ export default function Home() {
           </div>
         </div>
       </main>
+
+      <footer className="no-print mx-auto max-w-[1200px] px-3 pb-8 text-center text-xs sm:px-6" style={{ color: "var(--muted)" }}>
+        Dibuat oleh{" "}
+        <a href="https://audhyno.vercel.app" className="underline underline-offset-2" target="_blank" rel="noopener">
+          Dude Audhyno Danarto
+        </a>
+      </footer>
 
       {toast && (
         <div role="status" className="no-print fixed bottom-5 left-1/2 z-50 -translate-x-1/2 rounded-xl border px-4 py-2.5 text-xs font-semibold shadow-2xl" style={{ borderColor: "var(--border-2)", background: "var(--bg-2)", color: "var(--text)" }}>
